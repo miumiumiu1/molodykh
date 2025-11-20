@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cool Company</title>
+    <link rel="stylesheet" href="css/main.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Ubuntu:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="hero">
+           <div class="hero-container">
+            <div class="hero-text">
+                <div class="logo" style="display:flex;align-items:center;gap:10px;">
+                    <button id="themeToggleIcon" class="theme-toggle-icon" title="Сменить тему">🌙</button>
+                    <img src="img/logo.png" alt="Логотип компании">
+                 </div>
+                <h2>С помощью нас вы сможете сделать о чем <span>желаете!</span></h2>
+                <p>Наши возможности + опыт позволят Вам достичь огромного успеха. Мы верим в вас! и знаем это на 100%. Вас не остановить!</p>
+                <button>Узнать подробнее...</button>
+            </div>
+            <div class="hero-image">
+                <img src="img/header-img.png" alt="Phone mockup">
+            </div>
+        </div>
+    
+    </header>
+
+    <section class="services">
+        <h3>Что Вам необходимо?</h3>
+        <div class="services-container">
+            <div class="service-item">
+                <img src="img/f3.png" alt="Первый блок">
+                <h4>Первый блок</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+            </div>
+            <div class="service-item">
+                <img src="img/f4.png" alt="Второй блок">
+                <h4>Второй блок</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit?</p>
+            </div>
+            <div class="service-item">
+                <img src="img/f5.png" alt="Третий блок">
+                <h4>Третий блок</h4>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit!</p>
+            </div>
+        </div>
+            </div>
+    </section>
+
+    <section class="callback">
+        
+    <section class="order-service">
+        <div class="order-service-container">
+        <h3>Форма заказа услуги</h3>
+        <form class="callback-form order-form" id="orderServiceForm" novalidate>
+            <input type="text" name="name" placeholder="Имя">
+            <input type="email" name="email" placeholder="Электронная почта (Email)">
+            <input type="tel" name="phone" placeholder="Телефон">
+            <select name="service">
+                <option value="">Какую услугу вы хотите?</option>
+                <option value="consult">Консультация</option>
+                <option value="setup">Настройка</option>
+                <option value="support">Поддержка</option>
+            </select>
+            <textarea name="comment" placeholder="Комментарий (необязательно)" rows="4"></textarea>
+            <button type="submit">Отправить заявку</button>
+        </form>
+        <div id="orderServiceResult"></div>
+    </section>
+
+        <h3>Форма заказа обратного звонка</h3>
+        <form class="callback-form" id="callbackForm">
+            <input type="text" name="cb_name" placeholder="Имя" required minlength="2" maxlength="50">
+            <input type="email" name="cb_email" placeholder="Электронная почта (Email)" required>
+            <input type="tel" name="cb_phone" placeholder="Телефон" required pattern="^\+?\d[\d\s\-\(\)]{9,}$">
+            <input type="text" name="cb_topic" placeholder="Какая тема Вас интересует?" required minlength="3" maxlength="100">
+            <button type="submit">Отправить вопрос!</button>
+        </form>
+        <div id="callbackResult"></div>
+    </section>
+
+    <footer>
+        <p>© Все права на этом сайте защищены</p>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
